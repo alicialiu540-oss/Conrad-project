@@ -22,3 +22,21 @@ body{background:var(--paper)}
 .custom-logo img{position:absolute;display:block;width:227.273%;max-width:none;height:auto;left:-63.636%;top:-35%;}
 .rehab-brand{gap:12px}.footer-brand{gap:10px}.footer-brand .custom-logo{width:33px;height:45px}
 @media(max-width:650px){.rehab-brand{gap:8px}.rehab-brand .custom-logo{width:33px;height:45px}}
+
+#language-toggle {
+  background: transparent;
+  border: 1px solid #b6c8bc;
+  border-radius: 20px;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+#language-toggle .current-language { font-weight: 700; text-decoration: underline; }
+@media (max-width: 450px) {
+  .header { gap: 8px; }
+  .header nav { gap: 6px; }
+  .header .brand-words strong { font-size: 15px; }
+  #language-toggle { padding-inline: 6px; font-size: 11px; }
+}
