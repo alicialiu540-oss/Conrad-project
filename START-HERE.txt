@@ -1,0 +1,32 @@
+CONRAD — EDITABLE WEBSITE SOURCE
+
+Open the extracted folder in VS Code or another text editor.
+
+EDIT THESE FILES
+web/templates/index.html — page text and layout
+web/static/styles.css — colors, fonts, and spacing
+web/static/app.js — upload controls and results display
+web_app.py — Python server and video-analysis workflow
+
+RUN ON YOUR EXISTING MAC
+The original project already has the Python environments installed.
+Edit the original project files, or copy your edited files from this package
+back into /Users/anjunliu/ConradProject (back up originals first).
+Then run in Terminal:
+  cd /Users/anjunliu/ConradProject
+  .venv/bin/python web_app.py
+Open http://127.0.0.1:5050 in your browser.
+Stop an existing server before starting another on the same port.
+Restart the server after Python changes and refresh the browser after UI edits.
+
+RUN AS A SEPARATE COPY
+Follow README.md to set up .venv and .venv-mediapipe, install the respective
+requirements, and install requirements-web.txt into .venv. Dependency pins
+were chosen for the original Intel Mac; other platforms may require changes.
+
+This is editable source, not a standalone executable. Opening the HTML file
+by itself will not run video analysis: the Python server and dependencies
+are required. Python virtual environments, videos, generated results, model
+weights, and local credentials are not included. The recorded example needs
+its original local assets; uploaded-reference LSTM comparison trains a new
+model for your pair. YOLO analysis needs its model weights.
